@@ -104,3 +104,5 @@ require (
 	gopkg.in/alexcesaro/quotedprintable.v3 v3.0.0-20150716171945-2caba252f4dc // indirect
 	nhooyr.io/websocket v1.8.7 // indirect
 )
+
+replace golang.org/x/crypto v0.9.0 => patch.socket.dev/gopatch/c6ae19ab-613e-4c31-b4d0-37c0b758e757 v0.9.0-socketpatch.1
